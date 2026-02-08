@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mern-file-management/static/css/main.451d0db1.css",
+    "main.js": "/mern-file-management/static/js/main.36627f5a.js",
+    "index.html": "/mern-file-management/index.html",
+    "main.451d0db1.css.map": "/mern-file-management/static/css/main.451d0db1.css.map",
+    "main.36627f5a.js.map": "/mern-file-management/static/js/main.36627f5a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.451d0db1.css",
+    "static/js/main.36627f5a.js"
+  ]
+}
